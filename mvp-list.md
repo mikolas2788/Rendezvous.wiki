@@ -11,8 +11,8 @@ Metup is a Meetup clone, which is a social platform allowing people to find or c
 4. Events and RSVPs (04/1/2019, 2 days)
 * Users can create new events
 * Users can RSVP for current events
-5. Calendar (04/2/2019, 1 days)
+5. Calendar (04/3/2019, 1 days)
 * Users (and non-users) can view a chronologically ordered list of upcoming events based on selected dates on a calendar
-6. Search (04/3/2019, 1 day)
+6. Search (04/4/2019, 1 day)
 * Users (and non-users) can search by location and group info (name, description)
-7. Production README (04/4/2019, 0.5 days)
+7. Production README (04/5/2019, 0.5 days)

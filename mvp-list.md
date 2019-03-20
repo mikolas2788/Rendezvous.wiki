@@ -16,8 +16,3 @@ Metup is a Meetup clone, which is a social platform allowing people to find or c
 6. Search (04/3/2019, 1 day)
 * Users (and non-users) can search by location and group info (name, description)
 7. Production README (04/4/2019, 0.5 days)
-
-Groups and joining groups
-Events and RSVPs
-Calendar (on group page)
-Search by location and group info (name, description)

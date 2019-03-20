@@ -1,4 +1,4 @@
-[Metup Live](https://github.com/mikolas2788/Metup/wiki/Home/_edit)
+[Rendezvous Live](https://github.com/mikolas2788/Metup/wiki/Home/_edit)
 
 * [MVP List](https://github.com/mikolas2788/Metup/wiki/mvp-list)
 * [Schema](https://github.com/mikolas2788/Metup/wiki/schema)

@@ -1,4 +1,4 @@
-Metup is a Meetup clone, which is a social platform allowing people to find or create local groups based on their interests. 
+Rendezvous is a Meetup clone, which is a social platform allowing people to find or create local groups based on their interests. 
 
 1. Hosting on Heroku (03/26/2019)
 2. New account creation, login, and guest/demo login (03/28/2019, 2 days)

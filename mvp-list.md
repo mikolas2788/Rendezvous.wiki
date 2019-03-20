@@ -2,9 +2,9 @@ Metup is a Meetup clone, which is a social platform allowing people to find or c
 
 1. Hosting on Heroku (03/26/2019)
 2. New account creation, login, and guest/demo login (03/28/2019, 2 days)
-  * Users can sign up, sign in, log out`
-  * Users can test the site using a demo login`
-  * Users can't use certain features without logging in (i.e. creating or signing up for groups)`
+  * Users can sign up, sign in, log out
+  * Users can test the site using a demo login
+  * Users can't use certain features without logging in (i.e. creating or signing up for groups)
 3. Groups (03/30/2019, 2 days)
   * Users can create new groups
   * Users can join current groups

@@ -25,7 +25,7 @@
 |about|text|not null|
 |members|string|not null, indexed, unique|
 |photos|string|not null|
-|discussions|text|not null|
+|discussions|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 

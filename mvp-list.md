@@ -8,7 +8,9 @@ Rendezvous is a Meetup clone, which is a social platform allowing people to find
 ### 3. Groups (03/30/2019, 2 days)
   * Users can create new groups
   * Users can join current groups
+  * Users can become members of groups
 ### 4. Events and RSVPs (04/1/2019, 2 days)
+  * Users can create new events
   * Users can create new events
   * Users can RSVP for current events
 ### 5. Calendar (04/3/2019, 1 days)

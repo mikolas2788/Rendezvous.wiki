@@ -6,8 +6,8 @@
 |email|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
-|first_name|string|not null|
-|last_name|string|not null|
+|first_name|string||
+|last_name|string||
 |profile_picture_url|string||
 |bio|text||
 |location|string|not null|

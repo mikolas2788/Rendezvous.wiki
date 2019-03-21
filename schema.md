@@ -28,6 +28,7 @@
 |discussions|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* creator_id references a user
 
 ## events
 | column name | data type | details | 
@@ -47,6 +48,8 @@
 |comments|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* creator_id references a user
+* group_id references a group
 
 ## members
 | column name | data type | details | 
@@ -56,6 +59,8 @@
 |group_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* user_id references a user 
+* group_id references a group
 
 ## attendees
 | column name | data type | details | 
@@ -65,3 +70,5 @@
 |event_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* user_id references a user 
+* group_id references a event

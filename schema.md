@@ -23,12 +23,10 @@
 |group_picture_url|string|not null|
 |location|string|not null, indexed|
 |about|text|not null|
-|members|string|not null, indexed, unique|
-|photos|string|not null|
-|discussions|text||
+|public|boolean|default true|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* creator_id references a user
+* `creator_id` references a user
 
 ## events
 | column name | data type | details | 
@@ -42,14 +40,12 @@
 |start_time|date|not null|
 |end_time|date|not null|
 |details|text|not null|
-|members|string|not null, indexed, unique|
-|photos|string|not null|
 |price|float||
-|comments|string||
+|public|boolean|default true|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* creator_id references a user
-* group_id references a group
+* `creator_id` references a user
+* `group_id` references a group
 
 ## members
 | column name | data type | details | 
@@ -59,8 +55,8 @@
 |group_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* user_id references a user 
-* group_id references a group
+* `user_id` references a user 
+* `group_id` references a group
 
 ## attendees
 | column name | data type | details | 
@@ -70,5 +66,5 @@
 |event_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* user_id references a user 
-* group_id references a event
+* `user_id` references a user 
+* `event_id` references a event

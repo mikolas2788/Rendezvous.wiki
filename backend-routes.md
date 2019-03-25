@@ -1,21 +1,24 @@
 ### Pending
 
 Backend Routes
-HTML
+## HTML
 GET / StaticPagesController#root
-API Endpoints
-users
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
+## API Endpoints
+### users
+GET /api/users - returns the user information 
 POST /api/users - sign up
-session
+### session
 POST /api/session - log in
 DELETE /api/session - log out
-chirps
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
-likes
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+## Groups
+GET /api/groups - list all groups based on search information
+GET /api/groups/:id - shows a specific group
+POST /api/groups - creates a group
+PATCH /api/groups/:id - edits a group
+DELETE /api/groups/:id - deletes a group
+## Events
+GET /api/events - list all events based on search information
+GET /api/events/:id - shows a specific event
+POST /api/events - creates an event
+PATCH /api/events/:id - edits an event
+DELETE /api/events/:id - deletes an event

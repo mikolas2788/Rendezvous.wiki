@@ -69,17 +69,24 @@
         id: 15,
         title: "Monster Fishers",
         image_url: image/big_tuna.png,
-        city: New York,
+        location: Pier 22, NYC, 11315
         description: We meet once a month to go tuna fishing, noobies welcome. 
+        start_date: April 3, 2019, 4 am
+        end_date: April 3, 2019, 8 pm,
         creator_id: 516,
         member_count: 289,
       },
       21: {
-        title: 25,
-        img_url: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        id: 21,
+        title: "NYC Acupuncturists",
+        image_url: image/needle_work.png,
+        location: 435 W 72nd st, Floor 3, NY, NY, 15123
+        description: Members are licensed acupuncturists who meet to improve our techniques and discuss best practices for prospective clients.
+        start_date: April 5, 2019, 6 pm
+        end_date: April 5, 2019, 9 pm,
+        creator_id: 24,
+        attendees: 4,
+        attendee_id: [51, 416, 12, 847],
       }
     }
   },

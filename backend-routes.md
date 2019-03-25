@@ -4,10 +4,10 @@ Backend Routes
 ## HTML
 * GET / StaticPagesController#root
 ## API Endpoints
-### users
+### Users
 * GET /api/users - returns the user information 
 * POST /api/users - sign up
-### session
+### Session
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### Groups

@@ -95,7 +95,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    groupForm: ["Group title cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 85 }
 }

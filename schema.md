@@ -10,7 +10,8 @@
 |last_name|string||
 |profile_picture_url|string||
 |bio|text||
-|location|string|not null|
+|longitude|float|not null|
+|latitude|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -21,7 +22,8 @@
 |title|string|not null, indexed, unique|
 |creator_id|integer|not null, indexed, foreign key|
 |group_picture_url|string|not null|
-|location|string|not null, indexed|
+|longitude|float|not null|
+|latitude|float|not null|
 |about|text|not null|
 |public|boolean|default true|
 |created_at|datetime|not null|
@@ -36,7 +38,8 @@
 |creator_id|integer|not null, indexed, foreign key|
 |group_id|integer|not null, indexed, foreign key|
 |event_picture_url|string|not null|
-|location|string|not null, indexed|
+|longitude|float|not null|
+|latitude|float|not null|
 |start_time|date|not null|
 |end_time|date|not null|
 |details|text|not null|

@@ -64,6 +64,7 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |event_id|integer|not null, indexed, foreign key|
+|status|boolean|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `user_id` references a user 

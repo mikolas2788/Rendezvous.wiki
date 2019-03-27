@@ -5,8 +5,7 @@
     users: {
       1: {
         id: 1,
-        username: mikolas2788
-        email: Ilovemycat@gmail.com
+        email: mikolas2788@yahoo.com
         first_name: Myron
         last_name: Yook
         profile_picture_url: 
@@ -18,8 +17,7 @@
       },
       2: {
         id: 2,
-        username: ebokianchica286
-        email: folkdance4life@gmail.com
+        email: ebokianchica286@gmail.com
         first_name: Stephanie
         last_name: Keller
         profile_picture_url: 
@@ -31,8 +29,7 @@
       },
       3: {
         id: 3,
-        username: princetonjanitor37
-        email: koreanpapi27@gmail.com
+        email: princetonjanitor37@aol.com
         first_name: Dan
         last_name: Noh
         profile_picture_url: 

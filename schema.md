@@ -49,7 +49,7 @@
 * `creator_id` references a user
 * `group_id` references a group
 
-## members
+## memberships
 | column name | data type | details | 
 |:------------|:------------:|:------------:|
 |id|integer|not null, primary key|

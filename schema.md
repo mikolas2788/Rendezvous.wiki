@@ -60,7 +60,7 @@
 * `user_id` references a user 
 * `group_id` references a group
 
-## attendees
+## RSVPs
 | column name | data type | details | 
 |:------------|:------------:|:------------:|
 |id|integer|not null, primary key|

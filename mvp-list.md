@@ -7,7 +7,7 @@
   * Users can test the site using a demo login
   * Users can't use certain features without logging in (i.e. creating or signing up for groups)
 
-### 3. Groups (03/30/2019, 2 days)
+### 3. Groups and Memberships(03/30/2019, 2 days)
   * Users can create new groups
   * Users can edit their groups
   * Users can delete their groups
